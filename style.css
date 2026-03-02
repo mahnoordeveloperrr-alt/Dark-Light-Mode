@@ -1,0 +1,70 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+:root{
+    --primary-color : #ffffff;
+    --secondary-color : hsl(0, 0%, 0%);
+}
+a{
+    color: #ffffff;
+    text-decoration: none;
+}
+.dark-them{
+    --primary-color : #000000;
+    --secondary-color : hsl(0, 0%, 100%);
+}
+#logo{
+    text-decoration: none;
+    color: var(--primary-color);
+    font-size: 20px;
+}
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 100vh;
+    background-color: var(--primary-color);
+}
+.nd{
+    border-radius: 50% 20% / 10% 40%;
+    background-color: rgb(194, 153, 21);
+    height: 500px;
+    width: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.nd img{
+    height: 500px;
+    width: 500px;
+    margin-inline: auto;
+}
+h1{
+    font-size: 70px;
+    font-weight: 900px;
+    text-transform: capitalize;
+    font-family: sans-serif;
+    color: var(--secondary-color);
+}
+h2{
+    font-size: 35px;
+    text-transform: capitalize;
+    font-family: sans-serif;
+    color: var(--secondary-color);
+}
+h2 span{
+    color: rgb(194, 153, 21);
+    font-family: cursive;
+}
+li a{
+    text-decoration: none;
+    color: var(--primary-color);
+    font-size: 20px;
+}
+li{
+    list-style: none;
+}
+form img{
+    cursor: pointer;
+}
